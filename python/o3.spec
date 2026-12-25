@@ -22,7 +22,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='O3',
+    name='O3-Utility-Python',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,

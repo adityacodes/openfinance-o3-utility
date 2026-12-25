@@ -18,6 +18,19 @@ ENV/
 build/
 dist/
 *.manifest
+*.exe
+
+# Go
+go/target/
+*.exe~
+*.dll
+*.dylib
+*.test
+*.out
+coverage.*
+go.work
+go.work.sum
+vendor/
 
 # Environment variables & secrets
 .env
